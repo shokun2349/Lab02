@@ -31,7 +31,7 @@ public class Book {
             this.price = this.price - discountAmout;
             System.out.println("The discount of this book = " + discountPercentage + "% | New price = " + this.price);
         }else{
-            System.out.println("Error: invalid discount");
+            System.out.println("Error: invalid discount ");
         }
     }
 }
